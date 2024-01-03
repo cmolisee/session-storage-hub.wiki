@@ -32,3 +32,23 @@ exceptions:
     column to expand/collapse it.
 -   Arrays will be collapsed and you must click on the array in the right hand
     column to expand/collapse it.
+
+## Development
+
+#### Docker
+
+NOTE: This assumes you have docker pre-requisites installed and configured on your local machin.
+
+* Run the following command to setup docker for the first time on your local machine `docker-compose up --build --no-recreate -d`
+* Any time after that run the following command to start the container on your local machine `docker-compose up -d`
+* Use the following command to verify the container is running `docker-compose ps`
+
+Use the following commands to step into the docker shell and then you can build the application:
+`docker exec -it vite_docker sh`
+`npm i && npm run build`
+
+Some other useful commands:
+* If the container is already running and you can't seem to start it up or access it you can remove it and recreate it with `docker rm vite_docker`
+* You can start dev mode to view your extension with `npm run dev`. NOTE: this is nice for UI/UX stuff but likely wont be functional with chrome api's etc....
+* If you are in the docker shell you can exit with `exit`
+* To fully test the functionality you will have to build the extension on your local and then install it to your browser and test it from their using dev tools, chrome extension manager, etc....
