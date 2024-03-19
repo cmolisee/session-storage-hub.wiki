@@ -1,7 +1,3 @@
-## Session Storage Hub - How To Install
-
-<br />
-
 ### Latest Release .zip file
 
 1. Go to the <a href="https://github.com/cmolisee/session-storage-hub/releases/latest">latest release page</a>.
