@@ -1,4 +1,4 @@
-## Welcome to Session Storage Hub Wiki
+## Welcome!
 
 Session Storage Hub is a Chrome browser extension for making the interaction, manipulation, and transportation of session storage data an easier and more pleasant experience.
 
