@@ -2,12 +2,10 @@
 
 Session Storage Hub is a Chrome browser extension for making the interaction, manipulation, and transportation of session storage data an easier and more pleasant experience.
 
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li><a href="#installation">Installation</a></li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#features">Submitting an Idea</a></li>
-    <li><a href="#bugs">Reporting an Issue</a></li>
-  </ol>
-</details>
+<div align="center">
+  <h3>Table of Contents</h3>
+  <div><a href="https://github.com/cmolisee/session-storage-hub/wiki/How-To-Install">Installation</a></div>
+  <div><a href="">Usage</a></div>
+  <div><a href="">Submitting an Idea</a></div>
+  <div><a href="">Reporting an Issue</a></div>
+</div>
