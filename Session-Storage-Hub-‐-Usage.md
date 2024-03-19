@@ -29,3 +29,14 @@
     * _There is no way to undo this besides reloading the tab for the pages default session storage data_.
 
   * **Clean**: This will remove all items from session storage with a key that begins with '@utility-fill-'.
+
+### The Editor
+
+The right hand column that displays the contents of each session storage item is a full-fledged json-editor. Some useful features of this editor is as follows:
+
+* **Text Search**: Press `CMD + F` or `CTRL + F` in the editor to search and/or replace text.
+* **Select Next Instance**: Highlight the target text and press `CMD + D` or `CTRL + D` to multi-select the next instance of that text.
+* **Undo**: Press `CMD + Z` or `CTRL + Z`
+* For a list of other default key mappings see [here](https://codemirror.net/docs/ref/#commands.defaultKeymap)
+
+**To save changes you must click the 'Submit Edits' button on the bottom-left. Otherwise content changes will not persist**
