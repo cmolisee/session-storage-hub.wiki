@@ -1,6 +1,6 @@
 ### View Session Storage Items
 
-![Session Storage Hub Extension View](https://github.com/cmolisee/session-storage-hub/blob/main/public/icon-32.png)
+![Extension Screenshot](https://github.com/cmolisee/session-storage-hub/blob/main/public/screenshot.png)
 
 * **Options**: Will navigate to the options page where you can select a theme of your choosing (the theme demonstrated in this image is 'bespin').
 
