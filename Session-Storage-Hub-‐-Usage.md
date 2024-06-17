@@ -14,21 +14,35 @@
 
   * _This will override/replace any items that have the same name_.
 
-* **Utilities**:
+* **Add**: This will create a new entry in session storage
 
-  * **Fill**: This will completely fill all session storage memory with data.
+  * _The key will default to a time hash at the time of creation_.
 
-    * _This will cause some slowness and may take a moment for the extension to update with populated values_.
+  * _The value will default to an empty object (i.e. `{}`)_.
+  
+  * **HOW TO EDIT/CHANGE THE KEY:**
 
-    * _The key for each item will have the following convention '@utility-fill-<number>'_.
+    * _Double-Click_ on the key to _EDIT_.
 
-    * _The content of each generated item will is an '@' character (there is no significance here)_.
+    * Press _Enter_ or click elsewhere in the extension window to save.
 
-  * **Clear**: This will completely delete all session storage data by calling `sessionStorage.clear()`.
+* **Delete**: This will generate a prompt with checkboxes for the user to select 1 or more entries to delete.
 
-    * _There is no way to undo this besides reloading the tab for the pages default session storage data_.
+  * _Caution: you cannot undo this_.
 
-  * **Clean**: This will remove all items from session storage with a key that begins with '@utility-fill-'.
+* **Fill**: This will completely fill all session storage memory with data.
+
+  * _This will cause some slowness and may take a moment for the extension to update with populated values_.
+
+  * _The key for each item will have the following convention '@utility-fill-<number>'_.
+
+  * _The content of each generated item will is an '@' character (there is no significance here)_.
+
+* **Clear**: This will completely delete all session storage data by calling `sessionStorage.clear()`.
+
+  * _There is no way to undo this besides reloading the tab for the pages default session storage data_.
+
+* **Clean**: This will remove all items from session storage with a key that begins with '@utility-fill-'.
 
 ### The Editor
 
