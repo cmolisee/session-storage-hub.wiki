@@ -1,14 +1,17 @@
-### Latest Release .zip file
-
-1. Go to the <a href="https://github.com/cmolisee/session-storage-hub/releases/latest">latest release page</a>.
-<aside><p><em>Note: If you currently have the extension installed, it will periodically query for the latest release and provide a link at the bottom of the extension!</em></p></aside>
-
-2. Under <b>Assets</b>, click on the <em>'Source code (zip)'</em> link and approve all prompts to download the .zip file and unpack it at a location of your choosing (i.e. /Documents)
-3. Open <b>Google Chrome</b> browser
-4. Open the <b>Extension Manager</b>
-<aside><p><em>In the top right-hand corner, ensure <b>Developer Mode</b> is enabled</em></p></aside>
-
-5. Select <b>Load Unpacked</b>
-6. Navigate to the location of the unpacked files and select the <b>/dist</b> folder
-
-The extension is now installed!
+<h3>Chrome/Edge Installation</h3>
+<ol>
+<li>Go to the <a href="https://github.com/cmolisee/session-storage-hub/releases/latest">latest release page</a>.</li>
+<li>Download the <em>Source code</em> file and unpack.</li>
+<li>Go to <em>Extension Manager</em> on Google Chrome and enable developer mode.</li>
+<li>Select Load unpacked and choose the /dist/chrome-mv3 folder from the unpacked source code files you downloaded.</li>
+<li>Reload your browser and you should now be able to use the extension.</li>
+(Optional: pin the extension to your toolbar).
+</ol>
+<hr>
+<h3>Safari/Firefox Installation</h3>
+<ol>
+<li>Go to the <a href="https://github.com/cmolisee/session-storage-hub/releases/latest">latest release page</a>.</li>
+<li>Download the <em>Source code</em> file and unpack.</li>
+<li>Follow the safari/Edge documentation for installing an unsigned extension <a href="https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension#Configure-Safari-in-macOS-to-run-unsigned-extensions">here</a>.</li>
+</ol>
+<hr>
