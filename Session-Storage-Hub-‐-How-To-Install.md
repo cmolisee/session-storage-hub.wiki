@@ -7,13 +7,14 @@
 <li>Reload your browser and you should now be able to use the extension.</li>
 (Optional: pin the extension to your toolbar).
 </ol>
-<hr>
+<hr/>
 <h3>Safari/Firefox Installation</h3>
 <ol>
 <li>Go to the <a href="https://github.com/cmolisee/session-storage-hub/releases/latest">latest release page</a>.</li>
 <li>Download the Safari or Firefox and unpack.</li>
 <li>Follow the safari/Edge documentation for installing an unsigned extension <a href="https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension#Configure-Safari-in-macOS-to-run-unsigned-extensions">here</a>.</li>
 </ol>
+<hr/>
 <h3>Dev Installation</h3>
 <ol>
 <li>Pull the most up to date branch.</li>
