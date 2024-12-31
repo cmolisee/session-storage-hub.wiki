@@ -1,56 +1,28 @@
-### View Session Storage Items
-
-![Extension Screenshot](https://github.com/cmolisee/session-storage-hub/blob/main/public/screenshot.png)
-
-* **Options**: Will navigate to the options page where you can select a theme of your choosing (the theme demonstrated in this image is 'bespin').
-
-* **Select All**: This will select all keys in session storage (i.e. it will toggle the checkmark icon next to each item in the left hand column).
-
-* **Unselect All**: This will unselect all keys in session storage (i.e. it will toggle the 'X' icon next to each item in the left hand column).
-
-* **Copy**: This will copy all "selected" items (i.e. all items with checkmark icon in the left hand column).
-
-* **Paste**: This will paste any items that were previously copied to the current tabs session storage.
-
-  * _This will override/replace any items that have the same name_.
-
-* **Add**: This will create a new entry in session storage
-
-  * _The key will default to a time hash at the time of creation_.
-
-  * _The value will default to an empty object (i.e. `{}`)_.
-  
-  * **HOW TO EDIT/CHANGE THE KEY:**
-
-    * _Double-Click_ on the key to _EDIT_.
-
-    * Press _Enter_ or click elsewhere in the extension window to save.
-
-* **Delete**: This will generate a prompt with checkboxes for the user to select 1 or more entries to delete.
-
-  * _Caution: you cannot undo this_.
-
-* **Fill**: This will completely fill all session storage memory with data.
-
-  * _This will cause some slowness and may take a moment for the extension to update with populated values_.
-
-  * _The key for each item will have the following convention '@utility-fill-<number>'_.
-
-  * _The content of each generated item will is an '@' character (there is no significance here)_.
-
-* **Clear**: This will completely delete all session storage data by calling `sessionStorage.clear()`.
-
-  * _There is no way to undo this besides reloading the tab for the pages default session storage data_.
-
-* **Clean**: This will remove all items from session storage with a key that begins with '@utility-fill-'.
-
-### The Editor
-
-The right hand column that displays the contents of each session storage item is a full-fledged json-editor. Some useful features of this editor is as follows:
-
-* **Text Search**: Press `CMD + F` or `CTRL + F` in the editor to search and/or replace text.
-* **Select Next Instance**: Highlight the target text and press `CMD + D` or `CTRL + D` to multi-select the next instance of that text.
-* **Undo**: Press `CMD + Z` or `CTRL + Z`
-* For a list of other default key mappings see [here](https://codemirror.net/docs/ref/#commands.defaultKeymap)
-
-**To save changes you must click the 'Submit Edits' button on the bottom-left. Otherwise content changes will not persist**
+<h1>How To Use</h1>
+<div>
+<h2>Controls</h2>
+<div><h3>Select All:</h2><p> Selects all available keys.</p></div>
+<div><h3>Unselect All:</h2><p> De-selects all available keys.</p></div>
+<div><h3>Copy:</h2><p> Copy all selected Keys to extension clipboard (this is separate from your normal copy/paste clipboard).</p></div>
+<div><h3>Paste:</h2><p> Paste all clipboard to the current tab (this will delete the existing storage and replace).</p></div>
+<div><h3>Add:</h2><p> Create a new entry with a random key and empty object body.</p></div>
+<div><h3>Delete:</h2><p> Delete the currently active entry (this is the entry that you are currently observing who's value is in the text editor).</p></div>
+<div><h3>Clear Storage:</h2><p> Completely delete all storage data.</p></div>
+</div>
+<hr/>
+<div>
+<h2>Changing Key Value</h2>
+<p>To change the value of a key you must first double click on the key you wish to change. This will convert that key to a text field and allow you to edit. When you are done editing you can click anywhere outside of that field or hit 'enter' to save it. If the key already exists it will cancel your changes to avoid duplicate keys.</p>
+</div>
+<hr/>
+<div>
+<h2>Editing the value</h2>
+<p>The active key is highlighted in the left hand column of the main grid. The value for that key is visible in the right hand column.</p>
+<p>To edit the value simply click or highlight wherever you wish to edit and type or paste. Once changes are detected you should see a 'save' or 'cancel' option at the bottom of the editor. Select 'save' to apply your changes both to the tab and the extension. Select 'cancel' to retain the original value before editing (this will clear all your edits).<p>
+<p>The editor is configured for JSON so any malformed content should trigger a red symbol in the gutter next to the offending line number AND a red squiggly line under the offending content.<p>
+<p>The editor provides additional features like search 'CTRL/CMD + F' or replace 'CTRL/CMD + R' similar to standalone IDE's to make finding content in a sea of text much easier.</p>
+</div>
+<div>
+<h2>Options/Theme</h2>
+<p>You can change the theme of your editor by selecting the 'Options' button in the top left. There you will see a dropdown to select from a set of available themes.</p>
+</div>
